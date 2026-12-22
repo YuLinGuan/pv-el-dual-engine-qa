@@ -1,0 +1,147 @@
+{
+  "test_good_count": 300,
+  "test_defect_count": 675,
+  "test_total": 975,
+  "test_auroc": 0.787393,
+  "test_ap": 0.908722,
+  "metrics_at_default_threshold": {
+    "threshold": 0.696274,
+    "tpr": 0.465185,
+    "fpr": 0.023333,
+    "precision": 0.978193,
+    "f1": 0.630522,
+    "tp": 314,
+    "fp": 7,
+    "tn": 293,
+    "fn": 361
+  },
+  "metrics_at_alt_threshold": {
+    "threshold": 0.63314,
+    "tpr": 0.588148,
+    "fpr": 0.16,
+    "precision": 0.892135,
+    "f1": 0.708929,
+    "tp": 397,
+    "fp": 48,
+    "tn": 252,
+    "fn": 278
+  },
+  "localization": {
+    "all_defects_count": 675,
+    "hit_exact_all": 0.474074,
+    "hit_margin16_all": 0.52,
+    "triggered_defects_count": 314,
+    "hit_exact_triggered": 0.789809,
+    "hit_margin16_triggered": 0.808917
+  },
+  "per_class": [
+    {
+      "cls_name": "crack",
+      "cls_name_zh": "隐裂",
+      "test_images": 145,
+      "recall_at_06963": 0.1931,
+      "recall_at_06331": 0.4966,
+      "loc_hit_exact": 0.4345,
+      "loc_hit_margin16": 0.5034
+    },
+    {
+      "cls_name": "finger",
+      "cls_name_zh": "断栅",
+      "test_images": 231,
+      "recall_at_06963": 0.0736,
+      "recall_at_06331": 0.2511,
+      "loc_hit_exact": 0.2208,
+      "loc_hit_margin16": 0.3247
+    },
+    {
+      "cls_name": "black_core",
+      "cls_name_zh": "黑芯",
+      "test_images": 150,
+      "recall_at_06963": 1.0,
+      "recall_at_06331": 1.0,
+      "loc_hit_exact": 0.9933,
+      "loc_hit_margin16": 0.9933
+    },
+    {
+      "cls_name": "thick_line",
+      "cls_name_zh": "粗线",
+      "test_images": 116,
+      "recall_at_06963": 0.1034,
+      "recall_at_06331": 0.2845,
+      "loc_hit_exact": 0.1379,
+      "loc_hit_margin16": 0.1897
+    },
+    {
+      "cls_name": "star_crack",
+      "cls_name_zh": "星形裂纹",
+      "test_images": 18,
+      "recall_at_06963": 0.2222,
+      "recall_at_06331": 0.3333,
+      "loc_hit_exact": 0.3889,
+      "loc_hit_margin16": 0.3889
+    },
+    {
+      "cls_name": "corner",
+      "cls_name_zh": "断角",
+      "test_images": 1,
+      "recall_at_06963": 1.0,
+      "recall_at_06331": 1.0,
+      "loc_hit_exact": 1.0,
+      "loc_hit_margin16": 1.0
+    },
+    {
+      "cls_name": "fragment",
+      "cls_name_zh": "碎片",
+      "test_images": 1,
+      "recall_at_06963": 1.0,
+      "recall_at_06331": 1.0,
+      "loc_hit_exact": 1.0,
+      "loc_hit_margin16": 1.0
+    },
+    {
+      "cls_name": "scratch",
+      "cls_name_zh": "划痕",
+      "test_images": 1,
+      "recall_at_06963": 0.0,
+      "recall_at_06331": 0.0,
+      "loc_hit_exact": 1.0,
+      "loc_hit_margin16": 1.0
+    },
+    {
+      "cls_name": "horizontal_dislocation",
+      "cls_name_zh": "横向位错",
+      "test_images": 40,
+      "recall_at_06963": 1.0,
+      "recall_at_06331": 1.0,
+      "loc_hit_exact": 0.0,
+      "loc_hit_margin16": 0.0
+    },
+    {
+      "cls_name": "vertical_dislocation",
+      "cls_name_zh": "竖向位错",
+      "test_images": 5,
+      "recall_at_06963": 1.0,
+      "recall_at_06331": 1.0,
+      "loc_hit_exact": 0.4,
+      "loc_hit_margin16": 0.6
+    },
+    {
+      "cls_name": "printing_error",
+      "cls_name_zh": "印刷错误",
+      "test_images": 1,
+      "recall_at_06963": 1.0,
+      "recall_at_06331": 1.0,
+      "loc_hit_exact": 0.0,
+      "loc_hit_margin16": 0.0
+    },
+    {
+      "cls_name": "short_circuit",
+      "cls_name_zh": "短路",
+      "test_images": 74,
+      "recall_at_06963": 1.0,
+      "recall_at_06331": 1.0,
+      "loc_hit_exact": 1.0,
+      "loc_hit_margin16": 1.0
+    }
+  ]
+}

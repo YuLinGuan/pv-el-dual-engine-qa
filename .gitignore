@@ -1,0 +1,42 @@
+# Virtual environments
+.venv/
+venv/
+env/
+.uv-cache/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Datasets, DB & local feedback
+data/
+
+# Model weights (download from GitHub Release v1.0.0)
+weights/*
+!weights/.gitkeep
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+
+# Training runs & release archives
+outputs/runs/
+outputs/phase1/
+outputs/release/
+runs/
+
+# OS / IDE / Notebooks
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

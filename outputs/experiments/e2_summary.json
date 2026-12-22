@@ -1,0 +1,246 @@
+{
+  "test_defective_images": 675,
+  "model_b_path": "weights/model_b_yolov8s.pt",
+  "model_b_overall": {
+    "mAP50": 0.782986,
+    "mAP50_95": 0.482923,
+    "precision": 0.824443,
+    "recall": 0.709928
+  },
+  "model_b_shared7": {
+    "mAP50": 0.904505,
+    "mAP50_95": 0.622129
+  },
+  "model_b_new5": {
+    "mAP50": 0.612859,
+    "mAP50_95": 0.288035
+  },
+  "model_b_normal_fpr": {
+    "normal_test_count": 300,
+    "fp_images": 13,
+    "fpr": 0.043333,
+    "total_fp_boxes": 14,
+    "examples": [
+      {
+        "filename": "img025557.jpg",
+        "num_boxes": 1,
+        "top_cls": "thick_line",
+        "top_conf": 0.2726
+      },
+      {
+        "filename": "img027884.jpg",
+        "num_boxes": 1,
+        "top_cls": "crack",
+        "top_conf": 0.5874
+      },
+      {
+        "filename": "img028086.jpg",
+        "num_boxes": 1,
+        "top_cls": "crack",
+        "top_conf": 0.4098
+      },
+      {
+        "filename": "img028764.jpg",
+        "num_boxes": 1,
+        "top_cls": "crack",
+        "top_conf": 0.3373
+      },
+      {
+        "filename": "img029848.jpg",
+        "num_boxes": 1,
+        "top_cls": "crack",
+        "top_conf": 0.2795
+      },
+      {
+        "filename": "img031890.jpg",
+        "num_boxes": 2,
+        "top_cls": "crack",
+        "top_conf": 0.6966
+      },
+      {
+        "filename": "img032083.jpg",
+        "num_boxes": 1,
+        "top_cls": "crack",
+        "top_conf": 0.4602
+      },
+      {
+        "filename": "img033087.jpg",
+        "num_boxes": 1,
+        "top_cls": "crack",
+        "top_conf": 0.3625
+      },
+      {
+        "filename": "img033813.jpg",
+        "num_boxes": 1,
+        "top_cls": "crack",
+        "top_conf": 0.3108
+      },
+      {
+        "filename": "img035052.jpg",
+        "num_boxes": 1,
+        "top_cls": "crack",
+        "top_conf": 0.3058
+      }
+    ]
+  },
+  "comparison_table": [
+    {
+      "model": "模型 A（开源 7 类 ONNX）",
+      "covered_classes": 7,
+      "overall_mAP50": 0.93388,
+      "overall_mAP50_95": 0.652212,
+      "precision": 0.897488,
+      "recall": 0.887396,
+      "shared7_mAP50": 0.93388,
+      "shared7_mAP50_95": 0.652212,
+      "new5_mAP50": 0.0,
+      "normal_fpr": 0.11
+    },
+    {
+      "model": "模型 B（自主微调 12 类 YOLOv8s）",
+      "covered_classes": 12,
+      "overall_mAP50": 0.782986,
+      "overall_mAP50_95": 0.482923,
+      "precision": 0.824443,
+      "recall": 0.709928,
+      "shared7_mAP50": 0.904505,
+      "shared7_mAP50_95": 0.622129,
+      "new5_mAP50": 0.612859,
+      "normal_fpr": 0.043333
+    }
+  ],
+  "per_class_comparison": [
+    {
+      "cls_name": "crack",
+      "cls_name_zh": "隐裂",
+      "in_model_a": true,
+      "model_a_AP50": 0.822388,
+      "model_a_AP50_95": 0.549101,
+      "model_b_AP50": 0.764048,
+      "model_b_AP50_95": 0.518534,
+      "model_b_precision": 0.829966,
+      "model_b_recall": 0.577778
+    },
+    {
+      "cls_name": "finger",
+      "cls_name_zh": "断栅",
+      "in_model_a": true,
+      "model_a_AP50": 0.934176,
+      "model_a_AP50_95": 0.563033,
+      "model_b_AP50": 0.91437,
+      "model_b_AP50_95": 0.527387,
+      "model_b_precision": 0.921151,
+      "model_b_recall": 0.848193
+    },
+    {
+      "cls_name": "black_core",
+      "cls_name_zh": "黑芯",
+      "in_model_a": true,
+      "model_a_AP50": 0.999675,
+      "model_a_AP50_95": 0.988953,
+      "model_b_AP50": 0.998494,
+      "model_b_AP50_95": 0.967822,
+      "model_b_precision": 0.992349,
+      "model_b_recall": 0.993377
+    },
+    {
+      "cls_name": "thick_line",
+      "cls_name_zh": "粗线",
+      "in_model_a": true,
+      "model_a_AP50": 0.853174,
+      "model_a_AP50_95": 0.483064,
+      "model_b_AP50": 0.835668,
+      "model_b_AP50_95": 0.457566,
+      "model_b_precision": 0.814391,
+      "model_b_recall": 0.787671
+    },
+    {
+      "cls_name": "star_crack",
+      "cls_name_zh": "星形裂纹",
+      "in_model_a": true,
+      "model_a_AP50": 0.931415,
+      "model_a_AP50_95": 0.59075,
+      "model_b_AP50": 0.820692,
+      "model_b_AP50_95": 0.500311,
+      "model_b_precision": 0.737861,
+      "model_b_recall": 0.75
+    },
+    {
+      "cls_name": "corner",
+      "cls_name_zh": "断角",
+      "in_model_a": false,
+      "model_a_AP50": null,
+      "model_a_AP50_95": null,
+      "model_b_AP50": 1.0,
+      "model_b_AP50_95": 0.3,
+      "model_b_precision": 1.0,
+      "model_b_recall": 0.74583
+    },
+    {
+      "cls_name": "fragment",
+      "cls_name_zh": "碎片",
+      "in_model_a": false,
+      "model_a_AP50": null,
+      "model_a_AP50_95": null,
+      "model_b_AP50": 0.142857,
+      "model_b_AP50_95": 0.128571,
+      "model_b_precision": 1.0,
+      "model_b_recall": 0.0
+    },
+    {
+      "cls_name": "scratch",
+      "cls_name_zh": "划痕",
+      "in_model_a": false,
+      "model_a_AP50": null,
+      "model_a_AP50_95": null,
+      "model_b_AP50": 0.0,
+      "model_b_AP50_95": 0.0,
+      "model_b_precision": 0.0,
+      "model_b_recall": 0.0
+    },
+    {
+      "cls_name": "horizontal_dislocation",
+      "cls_name_zh": "横向位错",
+      "in_model_a": true,
+      "model_a_AP50": 0.996595,
+      "model_a_AP50_95": 0.39753,
+      "model_b_AP50": 0.998656,
+      "model_b_AP50_95": 0.405207,
+      "model_b_precision": 1.0,
+      "model_b_recall": 0.943849
+    },
+    {
+      "cls_name": "vertical_dislocation",
+      "cls_name_zh": "竖向位错",
+      "in_model_a": false,
+      "model_a_AP50": null,
+      "model_a_AP50_95": null,
+      "model_b_AP50": 0.92144,
+      "model_b_AP50_95": 0.348138,
+      "model_b_precision": 0.611063,
+      "model_b_recall": 0.9
+    },
+    {
+      "cls_name": "printing_error",
+      "cls_name_zh": "印刷错误",
+      "in_model_a": false,
+      "model_a_AP50": null,
+      "model_a_AP50_95": null,
+      "model_b_AP50": 1.0,
+      "model_b_AP50_95": 0.663467,
+      "model_b_precision": 1.0,
+      "model_b_recall": 0.982199
+    },
+    {
+      "cls_name": "short_circuit",
+      "cls_name_zh": "短路",
+      "in_model_a": true,
+      "model_a_AP50": 0.999736,
+      "model_a_AP50_95": 0.993051,
+      "model_b_AP50": 0.999604,
+      "model_b_AP50_95": 0.978075,
+      "model_b_precision": 0.986537,
+      "model_b_recall": 0.990243
+    }
+  ]
+}

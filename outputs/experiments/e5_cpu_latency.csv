@@ -1,0 +1,6 @@
+﻿engine,samples,mean_ms,median_ms,p95_ms,fps
+模型 A（ONNX Runtime CPU）,30,78.4,77.48,83.65,12.76
+模型 B（YOLOv8s PyTorch CPU）,30,59.75,59.92,64.45,16.74
+PatchCore（Torch CPU 离线）,30,276.37,275.57,288.61,3.62
+双引擎 A（模型 A + PatchCore）,30,354.77,353.91,369.38,2.82
+双引擎 B（模型 B + PatchCore）,30,336.12,336.17,347.39,2.98

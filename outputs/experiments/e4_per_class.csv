@@ -1,0 +1,6 @@
+﻿cls_name,cls_name_zh,total_images,yolo_flagged,yolo_missed,yolo_miss_rate_pct,dual_missed_06963,dual_miss_rate_06963_pct,dual_missed_06331,dual_miss_rate_06331_pct
+corner,断角,7,7,0,0.0,0,0.0,0,0.0
+fragment,碎片,7,6,1,14.29,0,0.0,0,0.0
+printing_error,印刷错误,2,2,0,0.0,0,0.0,0,0.0
+scratch,划痕,3,2,1,33.33,1,33.33,0,0.0
+vertical_dislocation,竖向位错,34,19,15,44.12,0,0.0,0,0.0

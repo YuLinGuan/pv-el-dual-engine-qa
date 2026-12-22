@@ -1,0 +1,9 @@
+﻿scope_key,scope_label,threshold_name,threshold,total_images,yolo_flagged,yolo_missed,yolo_miss_rate_pct,pc_rescued_unknown,dual_flagged,dual_missed,dual_miss_rate_pct,miss_rate_drop_pp,relative_reduction_pct
+test_all_unknown,独立测试集（含混合未知，n=9）,default_0.6963,0.696274,9,8,1,11.11,1,9,0,0.0,11.11,100.0
+test_all_unknown,独立测试集（含混合未知，n=9）,high_recall_0.6331,0.63314,9,8,1,11.11,1,9,0,0.0,11.11,100.0
+test_pure_unknown,独立测试集（纯未知类别，n=7）,default_0.6963,0.696274,7,6,1,14.29,1,7,0,0.0,14.29,100.0
+test_pure_unknown,独立测试集（纯未知类别，n=7）,high_recall_0.6331,0.63314,7,6,1,14.29,1,7,0,0.0,14.29,100.0
+full_all_unknown,全量未覆盖缺陷（含混合未知，n=53）,default_0.6963,0.696274,53,36,17,32.08,16,52,1,1.89,30.19,94.12
+full_all_unknown,全量未覆盖缺陷（含混合未知，n=53）,high_recall_0.6331,0.63314,53,36,17,32.08,17,53,0,0.0,32.08,100.0
+full_pure_unknown,全量纯未知缺陷（无已知类共存，n=41）,default_0.6963,0.696274,41,24,17,41.46,16,40,1,2.44,39.02,94.12
+full_pure_unknown,全量纯未知缺陷（无已知类共存，n=41）,high_recall_0.6331,0.63314,41,24,17,41.46,17,41,0,0.0,41.46,100.0

@@ -1,0 +1,46 @@
+{
+  "device": "cpu",
+  "samples": 30,
+  "rows": [
+    {
+      "engine": "模型 A（ONNX Runtime CPU）",
+      "samples": 30,
+      "mean_ms": 78.4,
+      "median_ms": 77.48,
+      "p95_ms": 83.65,
+      "fps": 12.76
+    },
+    {
+      "engine": "模型 B（YOLOv8s PyTorch CPU）",
+      "samples": 30,
+      "mean_ms": 59.75,
+      "median_ms": 59.92,
+      "p95_ms": 64.45,
+      "fps": 16.74
+    },
+    {
+      "engine": "PatchCore（Torch CPU 离线）",
+      "samples": 30,
+      "mean_ms": 276.37,
+      "median_ms": 275.57,
+      "p95_ms": 288.61,
+      "fps": 3.62
+    },
+    {
+      "engine": "双引擎 A（模型 A + PatchCore）",
+      "samples": 30,
+      "mean_ms": 354.77,
+      "median_ms": 353.91,
+      "p95_ms": 369.38,
+      "fps": 2.82
+    },
+    {
+      "engine": "双引擎 B（模型 B + PatchCore）",
+      "samples": 30,
+      "mean_ms": 336.12,
+      "median_ms": 336.17,
+      "p95_ms": 347.39,
+      "fps": 2.98
+    }
+  ]
+}

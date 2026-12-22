@@ -1,0 +1,146 @@
+{
+  "model": "model_a",
+  "model_path": "weights/model_a_el.onnx",
+  "test_defective_images": 675,
+  "evaluated_classes": 7,
+  "overall": {
+    "mAP50": 0.93388,
+    "mAP50_95": 0.652212,
+    "precision": 0.897488,
+    "recall": 0.887396
+  },
+  "normal_fpr": {
+    "normal_test_count": 300,
+    "fp_images": 33,
+    "fpr": 0.11,
+    "total_fp_boxes": 34,
+    "examples": [
+      {
+        "filename": "img025647.jpg",
+        "num_boxes": 1,
+        "top_cls": "crack",
+        "top_conf": 0.4055
+      },
+      {
+        "filename": "img027884.jpg",
+        "num_boxes": 1,
+        "top_cls": "crack",
+        "top_conf": 0.4135
+      },
+      {
+        "filename": "img028554.jpg",
+        "num_boxes": 1,
+        "top_cls": "crack",
+        "top_conf": 0.7933
+      },
+      {
+        "filename": "img028653.jpg",
+        "num_boxes": 1,
+        "top_cls": "thick_line",
+        "top_conf": 0.2582
+      },
+      {
+        "filename": "img028698.jpg",
+        "num_boxes": 1,
+        "top_cls": "thick_line",
+        "top_conf": 0.3718
+      },
+      {
+        "filename": "img028764.jpg",
+        "num_boxes": 1,
+        "top_cls": "crack",
+        "top_conf": 0.4657
+      },
+      {
+        "filename": "img029513.jpg",
+        "num_boxes": 1,
+        "top_cls": "thick_line",
+        "top_conf": 0.2913
+      },
+      {
+        "filename": "img029695.jpg",
+        "num_boxes": 1,
+        "top_cls": "crack",
+        "top_conf": 0.2795
+      },
+      {
+        "filename": "img029847.jpg",
+        "num_boxes": 1,
+        "top_cls": "crack",
+        "top_conf": 0.2581
+      },
+      {
+        "filename": "img029848.jpg",
+        "num_boxes": 1,
+        "top_cls": "crack",
+        "top_conf": 0.4996
+      }
+    ]
+  },
+  "per_class": [
+    {
+      "cls_id": 0,
+      "cls_name": "black_core",
+      "cls_name_zh": "黑芯",
+      "precision": 0.982825,
+      "recall": 1.0,
+      "AP50": 0.999675,
+      "AP50_95": 0.988953
+    },
+    {
+      "cls_id": 1,
+      "cls_name": "crack",
+      "cls_name_zh": "隐裂",
+      "precision": 0.742273,
+      "recall": 0.805556,
+      "AP50": 0.822388,
+      "AP50_95": 0.549101
+    },
+    {
+      "cls_id": 2,
+      "cls_name": "finger",
+      "cls_name_zh": "断栅",
+      "precision": 0.928415,
+      "recall": 0.812541,
+      "AP50": 0.934176,
+      "AP50_95": 0.563033
+    },
+    {
+      "cls_id": 3,
+      "cls_name": "horizontal_dislocation",
+      "cls_name_zh": "横向位错",
+      "precision": 0.969492,
+      "recall": 0.966667,
+      "AP50": 0.996595,
+      "AP50_95": 0.39753
+    },
+    {
+      "cls_id": 4,
+      "cls_name": "short_circuit",
+      "cls_name_zh": "短路",
+      "precision": 0.981162,
+      "recall": 1.0,
+      "AP50": 0.999736,
+      "AP50_95": 0.993051
+    },
+    {
+      "cls_id": 5,
+      "cls_name": "star_crack",
+      "cls_name_zh": "星形裂纹",
+      "precision": 0.840681,
+      "recall": 0.85,
+      "AP50": 0.931415,
+      "AP50_95": 0.59075
+    },
+    {
+      "cls_id": 6,
+      "cls_name": "thick_line",
+      "cls_name_zh": "粗线",
+      "precision": 0.837568,
+      "recall": 0.777006,
+      "AP50": 0.853174,
+      "AP50_95": 0.483064
+    }
+  ],
+  "note": "Model A pretrained on azizasydykova/solar-cell-el-new (derived from PVEL-AD); test overlap possible."
+}

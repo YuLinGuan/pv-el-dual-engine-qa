@@ -1,0 +1,3 @@
+﻿model,covered_classes,overall_mAP50,overall_mAP50_95,precision,recall,shared7_mAP50,shared7_mAP50_95,new5_mAP50,normal_fpr
+模型 A（开源 7 类 ONNX）,7,0.93388,0.652212,0.897488,0.887396,0.93388,0.652212,0.0,0.11
+模型 B（自主微调 12 类 YOLOv8s）,12,0.782986,0.482923,0.824443,0.709928,0.904505,0.622129,0.612859,0.043333

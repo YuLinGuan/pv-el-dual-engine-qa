@@ -1,0 +1,1039 @@
+{
+  "uncovered_classes": [
+    "corner",
+    "fragment",
+    "printing_error",
+    "scratch",
+    "vertical_dislocation"
+  ],
+  "comparison": [
+    {
+      "scope_key": "test_all_unknown",
+      "scope_label": "独立测试集（含混合未知，n=9）",
+      "threshold_name": "default_0.6963",
+      "threshold": 0.696274,
+      "total_images": 9,
+      "yolo_flagged": 8,
+      "yolo_missed": 1,
+      "yolo_miss_rate_pct": 11.11,
+      "pc_rescued_unknown": 1,
+      "dual_flagged": 9,
+      "dual_missed": 0,
+      "dual_miss_rate_pct": 0.0,
+      "miss_rate_drop_pp": 11.11,
+      "relative_reduction_pct": 100.0
+    },
+    {
+      "scope_key": "test_all_unknown",
+      "scope_label": "独立测试集（含混合未知，n=9）",
+      "threshold_name": "high_recall_0.6331",
+      "threshold": 0.63314,
+      "total_images": 9,
+      "yolo_flagged": 8,
+      "yolo_missed": 1,
+      "yolo_miss_rate_pct": 11.11,
+      "pc_rescued_unknown": 1,
+      "dual_flagged": 9,
+      "dual_missed": 0,
+      "dual_miss_rate_pct": 0.0,
+      "miss_rate_drop_pp": 11.11,
+      "relative_reduction_pct": 100.0
+    },
+    {
+      "scope_key": "test_pure_unknown",
+      "scope_label": "独立测试集（纯未知类别，n=7）",
+      "threshold_name": "default_0.6963",
+      "threshold": 0.696274,
+      "total_images": 7,
+      "yolo_flagged": 6,
+      "yolo_missed": 1,
+      "yolo_miss_rate_pct": 14.29,
+      "pc_rescued_unknown": 1,
+      "dual_flagged": 7,
+      "dual_missed": 0,
+      "dual_miss_rate_pct": 0.0,
+      "miss_rate_drop_pp": 14.29,
+      "relative_reduction_pct": 100.0
+    },
+    {
+      "scope_key": "test_pure_unknown",
+      "scope_label": "独立测试集（纯未知类别，n=7）",
+      "threshold_name": "high_recall_0.6331",
+      "threshold": 0.63314,
+      "total_images": 7,
+      "yolo_flagged": 6,
+      "yolo_missed": 1,
+      "yolo_miss_rate_pct": 14.29,
+      "pc_rescued_unknown": 1,
+      "dual_flagged": 7,
+      "dual_missed": 0,
+      "dual_miss_rate_pct": 0.0,
+      "miss_rate_drop_pp": 14.29,
+      "relative_reduction_pct": 100.0
+    },
+    {
+      "scope_key": "full_all_unknown",
+      "scope_label": "全量未覆盖缺陷（含混合未知，n=53）",
+      "threshold_name": "default_0.6963",
+      "threshold": 0.696274,
+      "total_images": 53,
+      "yolo_flagged": 36,
+      "yolo_missed": 17,
+      "yolo_miss_rate_pct": 32.08,
+      "pc_rescued_unknown": 16,
+      "dual_flagged": 52,
+      "dual_missed": 1,
+      "dual_miss_rate_pct": 1.89,
+      "miss_rate_drop_pp": 30.19,
+      "relative_reduction_pct": 94.12
+    },
+    {
+      "scope_key": "full_all_unknown",
+      "scope_label": "全量未覆盖缺陷（含混合未知，n=53）",
+      "threshold_name": "high_recall_0.6331",
+      "threshold": 0.63314,
+      "total_images": 53,
+      "yolo_flagged": 36,
+      "yolo_missed": 17,
+      "yolo_miss_rate_pct": 32.08,
+      "pc_rescued_unknown": 17,
+      "dual_flagged": 53,
+      "dual_missed": 0,
+      "dual_miss_rate_pct": 0.0,
+      "miss_rate_drop_pp": 32.08,
+      "relative_reduction_pct": 100.0
+    },
+    {
+      "scope_key": "full_pure_unknown",
+      "scope_label": "全量纯未知缺陷（无已知类共存，n=41）",
+      "threshold_name": "default_0.6963",
+      "threshold": 0.696274,
+      "total_images": 41,
+      "yolo_flagged": 24,
+      "yolo_missed": 17,
+      "yolo_miss_rate_pct": 41.46,
+      "pc_rescued_unknown": 16,
+      "dual_flagged": 40,
+      "dual_missed": 1,
+      "dual_miss_rate_pct": 2.44,
+      "miss_rate_drop_pp": 39.02,
+      "relative_reduction_pct": 94.12
+    },
+    {
+      "scope_key": "full_pure_unknown",
+      "scope_label": "全量纯未知缺陷（无已知类共存，n=41）",
+      "threshold_name": "high_recall_0.6331",
+      "threshold": 0.63314,
+      "total_images": 41,
+      "yolo_flagged": 24,
+      "yolo_missed": 17,
+      "yolo_miss_rate_pct": 41.46,
+      "pc_rescued_unknown": 17,
+      "dual_flagged": 41,
+      "dual_missed": 0,
+      "dual_miss_rate_pct": 0.0,
+      "miss_rate_drop_pp": 41.46,
+      "relative_reduction_pct": 100.0
+    }
+  ],
+  "per_class": [
+    {
+      "cls_name": "corner",
+      "cls_name_zh": "断角",
+      "total_images": 7,
+      "yolo_flagged": 7,
+      "yolo_missed": 0,
+      "yolo_miss_rate_pct": 0.0,
+      "dual_missed_06963": 0,
+      "dual_miss_rate_06963_pct": 0.0,
+      "dual_missed_06331": 0,
+      "dual_miss_rate_06331_pct": 0.0
+    },
+    {
+      "cls_name": "fragment",
+      "cls_name_zh": "碎片",
+      "total_images": 7,
+      "yolo_flagged": 6,
+      "yolo_missed": 1,
+      "yolo_miss_rate_pct": 14.29,
+      "dual_missed_06963": 0,
+      "dual_miss_rate_06963_pct": 0.0,
+      "dual_missed_06331": 0,
+      "dual_miss_rate_06331_pct": 0.0
+    },
+    {
+      "cls_name": "printing_error",
+      "cls_name_zh": "印刷错误",
+      "total_images": 2,
+      "yolo_flagged": 2,
+      "yolo_missed": 0,
+      "yolo_miss_rate_pct": 0.0,
+      "dual_missed_06963": 0,
+      "dual_miss_rate_06963_pct": 0.0,
+      "dual_missed_06331": 0,
+      "dual_miss_rate_06331_pct": 0.0
+    },
+    {
+      "cls_name": "scratch",
+      "cls_name_zh": "划痕",
+      "total_images": 3,
+      "yolo_flagged": 2,
+      "yolo_missed": 1,
+      "yolo_miss_rate_pct": 33.33,
+      "dual_missed_06963": 1,
+      "dual_miss_rate_06963_pct": 33.33,
+      "dual_missed_06331": 0,
+      "dual_miss_rate_06331_pct": 0.0
+    },
+    {
+      "cls_name": "vertical_dislocation",
+      "cls_name_zh": "竖向位错",
+      "total_images": 34,
+      "yolo_flagged": 19,
+      "yolo_missed": 15,
+      "yolo_miss_rate_pct": 44.12,
+      "dual_missed_06963": 0,
+      "dual_miss_rate_06963_pct": 0.0,
+      "dual_missed_06331": 0,
+      "dual_miss_rate_06331_pct": 0.0
+    }
+  ],
+  "records": [
+    {
+      "split": "test",
+      "filename": "img000896.jpg",
+      "classes": [
+        "corner",
+        "crack"
+      ],
+      "unknown_classes": [
+        "corner"
+      ],
+      "is_pure_unknown": false,
+      "yolo_boxes": 2,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 0.885758
+    },
+    {
+      "split": "test",
+      "filename": "img003081.jpg",
+      "classes": [
+        "scratch"
+      ],
+      "unknown_classes": [
+        "scratch"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 1,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 0.594298
+    },
+    {
+      "split": "test",
+      "filename": "img003225.jpg",
+      "classes": [
+        "fragment"
+      ],
+      "unknown_classes": [
+        "fragment"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 1,
+      "yolo_pred_classes": [
+        "short_circuit"
+      ],
+      "pc_score": 1.0
+    },
+    {
+      "split": "test",
+      "filename": "img021045.jpg",
+      "classes": [
+        "finger",
+        "printing_error"
+      ],
+      "unknown_classes": [
+        "printing_error"
+      ],
+      "is_pure_unknown": false,
+      "yolo_boxes": 8,
+      "yolo_pred_classes": [
+        "crack",
+        "finger"
+      ],
+      "pc_score": 0.720968
+    },
+    {
+      "split": "test",
+      "filename": "img021911.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 0,
+      "yolo_pred_classes": [],
+      "pc_score": 0.949565
+    },
+    {
+      "split": "test",
+      "filename": "img021916.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 1,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 0.883569
+    },
+    {
+      "split": "test",
+      "filename": "img021926.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 1,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 0.956815
+    },
+    {
+      "split": "test",
+      "filename": "img021929.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 3,
+      "yolo_pred_classes": [
+        "black_core",
+        "crack"
+      ],
+      "pc_score": 0.997969
+    },
+    {
+      "split": "test",
+      "filename": "img021944.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 1,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 0.994948
+    },
+    {
+      "split": "val",
+      "filename": "img003220.jpg",
+      "classes": [
+        "fragment"
+      ],
+      "unknown_classes": [
+        "fragment"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 2,
+      "yolo_pred_classes": [
+        "black_core",
+        "finger"
+      ],
+      "pc_score": 1.0
+    },
+    {
+      "split": "val",
+      "filename": "img003229.jpg",
+      "classes": [
+        "scratch"
+      ],
+      "unknown_classes": [
+        "scratch"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 0,
+      "yolo_pred_classes": [],
+      "pc_score": 0.63576
+    },
+    {
+      "split": "val",
+      "filename": "img003704.jpg",
+      "classes": [
+        "corner",
+        "star_crack"
+      ],
+      "unknown_classes": [
+        "corner"
+      ],
+      "is_pure_unknown": false,
+      "yolo_boxes": 2,
+      "yolo_pred_classes": [
+        "crack",
+        "star_crack"
+      ],
+      "pc_score": 1.0
+    },
+    {
+      "split": "val",
+      "filename": "img021925.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 2,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 0.867784
+    },
+    {
+      "split": "val",
+      "filename": "img021932.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 0,
+      "yolo_pred_classes": [],
+      "pc_score": 1.0
+    },
+    {
+      "split": "val",
+      "filename": "img021934.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 2,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 1.0
+    },
+    {
+      "split": "val",
+      "filename": "img021940.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 1,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 1.0
+    },
+    {
+      "split": "val",
+      "filename": "img021942.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 3,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 1.0
+    },
+    {
+      "split": "train",
+      "filename": "img000857.jpg",
+      "classes": [
+        "corner",
+        "crack"
+      ],
+      "unknown_classes": [
+        "corner"
+      ],
+      "is_pure_unknown": false,
+      "yolo_boxes": 2,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 0.885758
+    },
+    {
+      "split": "train",
+      "filename": "img001001.jpg",
+      "classes": [
+        "crack",
+        "fragment"
+      ],
+      "unknown_classes": [
+        "fragment"
+      ],
+      "is_pure_unknown": false,
+      "yolo_boxes": 2,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 1.0
+    },
+    {
+      "split": "train",
+      "filename": "img001301.jpg",
+      "classes": [
+        "fragment"
+      ],
+      "unknown_classes": [
+        "fragment"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 1,
+      "yolo_pred_classes": [
+        "black_core"
+      ],
+      "pc_score": 0.900517
+    },
+    {
+      "split": "train",
+      "filename": "img001328.jpg",
+      "classes": [
+        "corner",
+        "crack"
+      ],
+      "unknown_classes": [
+        "corner"
+      ],
+      "is_pure_unknown": false,
+      "yolo_boxes": 5,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 0.960478
+    },
+    {
+      "split": "train",
+      "filename": "img002693.jpg",
+      "classes": [
+        "corner",
+        "finger"
+      ],
+      "unknown_classes": [
+        "corner"
+      ],
+      "is_pure_unknown": false,
+      "yolo_boxes": 3,
+      "yolo_pred_classes": [
+        "finger"
+      ],
+      "pc_score": 0.664876
+    },
+    {
+      "split": "train",
+      "filename": "img003021.jpg",
+      "classes": [
+        "fragment"
+      ],
+      "unknown_classes": [
+        "fragment"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 0,
+      "yolo_pred_classes": [],
+      "pc_score": 0.789651
+    },
+    {
+      "split": "train",
+      "filename": "img003222.jpg",
+      "classes": [
+        "corner",
+        "crack",
+        "finger"
+      ],
+      "unknown_classes": [
+        "corner"
+      ],
+      "is_pure_unknown": false,
+      "yolo_boxes": 3,
+      "yolo_pred_classes": [
+        "crack",
+        "finger"
+      ],
+      "pc_score": 1.0
+    },
+    {
+      "split": "train",
+      "filename": "img003224.jpg",
+      "classes": [
+        "black_core",
+        "corner"
+      ],
+      "unknown_classes": [
+        "corner"
+      ],
+      "is_pure_unknown": false,
+      "yolo_boxes": 1,
+      "yolo_pred_classes": [
+        "black_core"
+      ],
+      "pc_score": 1.0
+    },
+    {
+      "split": "train",
+      "filename": "img003230.jpg",
+      "classes": [
+        "crack",
+        "finger",
+        "scratch"
+      ],
+      "unknown_classes": [
+        "scratch"
+      ],
+      "is_pure_unknown": false,
+      "yolo_boxes": 1,
+      "yolo_pred_classes": [
+        "finger"
+      ],
+      "pc_score": 0.749658
+    },
+    {
+      "split": "train",
+      "filename": "img003705.jpg",
+      "classes": [
+        "crack",
+        "fragment"
+      ],
+      "unknown_classes": [
+        "fragment"
+      ],
+      "is_pure_unknown": false,
+      "yolo_boxes": 4,
+      "yolo_pred_classes": [
+        "black_core",
+        "crack"
+      ],
+      "pc_score": 1.0
+    },
+    {
+      "split": "train",
+      "filename": "img003706.jpg",
+      "classes": [
+        "black_core",
+        "fragment"
+      ],
+      "unknown_classes": [
+        "fragment"
+      ],
+      "is_pure_unknown": false,
+      "yolo_boxes": 1,
+      "yolo_pred_classes": [
+        "black_core"
+      ],
+      "pc_score": 1.0
+    },
+    {
+      "split": "train",
+      "filename": "img021838.jpg",
+      "classes": [
+        "printing_error"
+      ],
+      "unknown_classes": [
+        "printing_error"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 8,
+      "yolo_pred_classes": [
+        "finger"
+      ],
+      "pc_score": 0.693548
+    },
+    {
+      "split": "train",
+      "filename": "img021910.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 2,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 0.959363
+    },
+    {
+      "split": "train",
+      "filename": "img021912.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 0,
+      "yolo_pred_classes": [],
+      "pc_score": 0.928062
+    },
+    {
+      "split": "train",
+      "filename": "img021913.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 0,
+      "yolo_pred_classes": [],
+      "pc_score": 0.964713
+    },
+    {
+      "split": "train",
+      "filename": "img021914.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 0,
+      "yolo_pred_classes": [],
+      "pc_score": 0.98507
+    },
+    {
+      "split": "train",
+      "filename": "img021915.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 0,
+      "yolo_pred_classes": [],
+      "pc_score": 0.978778
+    },
+    {
+      "split": "train",
+      "filename": "img021917.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 0,
+      "yolo_pred_classes": [],
+      "pc_score": 1.0
+    },
+    {
+      "split": "train",
+      "filename": "img021918.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 1,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 1.0
+    },
+    {
+      "split": "train",
+      "filename": "img021919.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 0,
+      "yolo_pred_classes": [],
+      "pc_score": 1.0
+    },
+    {
+      "split": "train",
+      "filename": "img021920.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 1,
+      "yolo_pred_classes": [
+        "black_core"
+      ],
+      "pc_score": 0.989712
+    },
+    {
+      "split": "train",
+      "filename": "img021922.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 0,
+      "yolo_pred_classes": [],
+      "pc_score": 1.0
+    },
+    {
+      "split": "train",
+      "filename": "img021923.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 3,
+      "yolo_pred_classes": [
+        "black_core",
+        "crack"
+      ],
+      "pc_score": 1.0
+    },
+    {
+      "split": "train",
+      "filename": "img021927.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 0,
+      "yolo_pred_classes": [],
+      "pc_score": 0.893398
+    },
+    {
+      "split": "train",
+      "filename": "img021928.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 3,
+      "yolo_pred_classes": [
+        "crack",
+        "finger"
+      ],
+      "pc_score": 0.929206
+    },
+    {
+      "split": "train",
+      "filename": "img021930.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 3,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 0.840975
+    },
+    {
+      "split": "train",
+      "filename": "img021931.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 1,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 1.0
+    },
+    {
+      "split": "train",
+      "filename": "img021933.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 1,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 0.917219
+    },
+    {
+      "split": "train",
+      "filename": "img021935.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 0,
+      "yolo_pred_classes": [],
+      "pc_score": 0.953719
+    },
+    {
+      "split": "train",
+      "filename": "img021936.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 0,
+      "yolo_pred_classes": [],
+      "pc_score": 0.980178
+    },
+    {
+      "split": "train",
+      "filename": "img021937.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 1,
+      "yolo_pred_classes": [
+        "black_core"
+      ],
+      "pc_score": 1.0
+    },
+    {
+      "split": "train",
+      "filename": "img021938.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 0,
+      "yolo_pred_classes": [],
+      "pc_score": 1.0
+    },
+    {
+      "split": "train",
+      "filename": "img021939.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 2,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 0.972994
+    },
+    {
+      "split": "train",
+      "filename": "img021941.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 0,
+      "yolo_pred_classes": [],
+      "pc_score": 0.949767
+    },
+    {
+      "split": "train",
+      "filename": "img021943.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 1,
+      "yolo_pred_classes": [
+        "crack"
+      ],
+      "pc_score": 1.0
+    },
+    {
+      "split": "train",
+      "filename": "img021945.jpg",
+      "classes": [
+        "vertical_dislocation"
+      ],
+      "unknown_classes": [
+        "vertical_dislocation"
+      ],
+      "is_pure_unknown": true,
+      "yolo_boxes": 0,
+      "yolo_pred_classes": [],
+      "pc_score": 0.901854
+    }
+  ]
+}

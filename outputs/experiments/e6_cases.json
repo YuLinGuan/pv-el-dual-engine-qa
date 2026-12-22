@@ -1,0 +1,332 @@
+{
+  "total_cases": 4,
+  "cases": [
+    {
+      "case_id": "case1_model_a_miss_unknown_pc_rescue",
+      "title": "案例1：模型A漏检未知缺陷（PatchCore兜底召回）",
+      "filename": "img021911.jpg",
+      "gt_classes": [
+        "vertical_dislocation"
+      ],
+      "model_a_detections": [],
+      "model_b_detections": [
+        {
+          "cls_id": 9,
+          "cls_name": "vertical_dislocation",
+          "cls_name_zh": "竖向位错",
+          "confidence": 0.7235,
+          "bbox_xyxy": [
+            383.9,
+            41.4,
+            407.5,
+            798.2
+          ],
+          "area_ratio": 0.017,
+          "region": "中心区域"
+        },
+        {
+          "cls_id": 9,
+          "cls_name": "vertical_dislocation",
+          "cls_name_zh": "竖向位错",
+          "confidence": 0.6935,
+          "bbox_xyxy": [
+            622.8,
+            40.5,
+            649.7,
+            805.2
+          ],
+          "area_ratio": 0.0196,
+          "region": "中心区域"
+        },
+        {
+          "cls_id": 9,
+          "cls_name": "vertical_dislocation",
+          "cls_name_zh": "竖向位错",
+          "confidence": 0.6662,
+          "bbox_xyxy": [
+            142.2,
+            44.6,
+            168.2,
+            753.9
+          ],
+          "area_ratio": 0.0176,
+          "region": "左侧中部"
+        },
+        {
+          "cls_id": 9,
+          "cls_name": "vertical_dislocation",
+          "cls_name_zh": "竖向位错",
+          "confidence": 0.6193,
+          "bbox_xyxy": [
+            860.2,
+            40.1,
+            886.9,
+            805.2
+          ],
+          "area_ratio": 0.0195,
+          "region": "右侧中部"
+        },
+        {
+          "cls_id": 9,
+          "cls_name": "vertical_dislocation",
+          "cls_name_zh": "竖向位错",
+          "confidence": 0.4597,
+          "bbox_xyxy": [
+            19.1,
+            45.6,
+            47.9,
+            720.9
+          ],
+          "area_ratio": 0.0185,
+          "region": "左侧中部"
+        },
+        {
+          "cls_id": 9,
+          "cls_name": "vertical_dislocation",
+          "cls_name_zh": "竖向位错",
+          "confidence": 0.3202,
+          "bbox_xyxy": [
+            981.4,
+            40.4,
+            1011.7,
+            804.3
+          ],
+          "area_ratio": 0.0221,
+          "region": "右侧中部"
+        },
+        {
+          "cls_id": 9,
+          "cls_name": "vertical_dislocation",
+          "cls_name_zh": "竖向位错",
+          "confidence": 0.3134,
+          "bbox_xyxy": [
+            981.6,
+            272.0,
+            1003.4,
+            973.6
+          ],
+          "area_ratio": 0.0146,
+          "region": "右侧中部"
+        }
+      ],
+      "patchcore_score": 0.949565,
+      "patchcore_peak_region": "左下角",
+      "analysis": "模型A无竖向位错类别导致0框漏检；PatchCore异常分数超阈值触发人工复核，模型B微调后直接检出。",
+      "figure": "outputs/experiments/e6_failure_cases/case1_model_a_miss_unknown_pc_rescue_img021911.jpg"
+    },
+    {
+      "case_id": "case3_long_tail_or_subtle_miss",
+      "title": "案例3：极少样本/细微缺陷漏检（长尾挑战）",
+      "filename": "img003081.jpg",
+      "gt_classes": [
+        "scratch"
+      ],
+      "model_a_detections": [
+        {
+          "cls_id": 1,
+          "cls_name": "crack",
+          "cls_name_zh": "隐裂",
+          "confidence": 0.4533,
+          "bbox_xyxy": [
+            135.6,
+            485.1,
+            247.3,
+            516.4
+          ],
+          "area_ratio": 0.0033,
+          "region": "左侧中部"
+        }
+      ],
+      "model_b_detections": [
+        {
+          "cls_id": 0,
+          "cls_name": "crack",
+          "cls_name_zh": "隐裂",
+          "confidence": 0.4431,
+          "bbox_xyxy": [
+            137.7,
+            487.7,
+            249.1,
+            515.8
+          ],
+          "area_ratio": 0.003,
+          "region": "左侧中部"
+        },
+        {
+          "cls_id": 3,
+          "cls_name": "thick_line",
+          "cls_name_zh": "粗线",
+          "confidence": 0.2891,
+          "bbox_xyxy": [
+            732.2,
+            550.6,
+            813.7,
+            630.9
+          ],
+          "area_ratio": 0.0062,
+          "region": "右侧中部"
+        }
+      ],
+      "patchcore_score": 0.594298,
+      "patchcore_peak_region": "中心区域",
+      "analysis": "真实缺陷 ['scratch'] 在训练集中样本极少或目标细长，导致微调模型B漏检（检出 ['crack', 'thick_line']）。",
+      "figure": "outputs/experiments/e6_failure_cases/case3_long_tail_or_subtle_miss_img003081.jpg"
+    },
+    {
+      "case_id": "case4_patchcore_miss_subtle_yolo_hit",
+      "title": "案例4：PatchCore漏检细微缺陷（YOLO互补检出）",
+      "filename": "img001806.jpg",
+      "gt_classes": [
+        "finger"
+      ],
+      "model_a_detections": [
+        {
+          "cls_id": 2,
+          "cls_name": "finger",
+          "cls_name_zh": "断栅",
+          "confidence": 0.6774,
+          "bbox_xyxy": [
+            94.9,
+            473.8,
+            114.5,
+            575.1
+          ],
+          "area_ratio": 0.0019,
+          "region": "左侧中部"
+        },
+        {
+          "cls_id": 2,
+          "cls_name": "finger",
+          "cls_name_zh": "断栅",
+          "confidence": 0.4864,
+          "bbox_xyxy": [
+            182.0,
+            535.9,
+            199.1,
+            606.4
+          ],
+          "area_ratio": 0.0011,
+          "region": "左侧中部"
+        },
+        {
+          "cls_id": 2,
+          "cls_name": "finger",
+          "cls_name_zh": "断栅",
+          "confidence": 0.4776,
+          "bbox_xyxy": [
+            221.2,
+            767.9,
+            239.3,
+            846.6
+          ],
+          "area_ratio": 0.0014,
+          "region": "左下角"
+        },
+        {
+          "cls_id": 2,
+          "cls_name": "finger",
+          "cls_name_zh": "断栅",
+          "confidence": 0.3327,
+          "bbox_xyxy": [
+            383.2,
+            686.6,
+            400.4,
+            763.0
+          ],
+          "area_ratio": 0.0013,
+          "region": "中下部"
+        },
+        {
+          "cls_id": 2,
+          "cls_name": "finger",
+          "cls_name_zh": "断栅",
+          "confidence": 0.296,
+          "bbox_xyxy": [
+            516.6,
+            314.4,
+            530.5,
+            387.5
+          ],
+          "area_ratio": 0.001,
+          "region": "中心区域"
+        }
+      ],
+      "model_b_detections": [
+        {
+          "cls_id": 1,
+          "cls_name": "finger",
+          "cls_name_zh": "断栅",
+          "confidence": 0.7102,
+          "bbox_xyxy": [
+            97.4,
+            474.0,
+            113.7,
+            576.9
+          ],
+          "area_ratio": 0.0016,
+          "region": "左侧中部"
+        },
+        {
+          "cls_id": 1,
+          "cls_name": "finger",
+          "cls_name_zh": "断栅",
+          "confidence": 0.6072,
+          "bbox_xyxy": [
+            221.5,
+            767.4,
+            239.5,
+            847.1
+          ],
+          "area_ratio": 0.0014,
+          "region": "左下角"
+        },
+        {
+          "cls_id": 1,
+          "cls_name": "finger",
+          "cls_name_zh": "断栅",
+          "confidence": 0.403,
+          "bbox_xyxy": [
+            382.8,
+            687.3,
+            400.9,
+            765.5
+          ],
+          "area_ratio": 0.0013,
+          "region": "中下部"
+        },
+        {
+          "cls_id": 1,
+          "cls_name": "finger",
+          "cls_name_zh": "断栅",
+          "confidence": 0.3706,
+          "bbox_xyxy": [
+            181.5,
+            537.0,
+            199.2,
+            607.6
+          ],
+          "area_ratio": 0.0012,
+          "region": "左侧中部"
+        }
+      ],
+      "patchcore_score": 0.45848,
+      "patchcore_peak_region": "中心区域",
+      "analysis": "PatchCore在256×256分辨率下对局部细小['finger']响应偏低（0.4585），但YOLO高分辨率分支准确定位。",
+      "figure": "outputs/experiments/e6_failure_cases/case4_patchcore_miss_subtle_yolo_hit_img001806.jpg"
+    },
+    {
+      "case_id": "case5_normal_cell_false_positive",
+      "title": "案例5：正常电池片纹理干扰误报",
+      "filename": "img032379.jpg",
+      "gt_classes": [
+        "good"
+      ],
+      "model_a_detections": [],
+      "model_b_detections": [],
+      "patchcore_score": 0.788837,
+      "patchcore_peak_region": "右下角",
+      "analysis": "晶体硅片自身晶界暗纹较重，导致PatchCore异常分数偏高（0.7888 >= 0.6963），体现工业阈值与误报率权衡。",
+      "figure": "outputs/experiments/e6_failure_cases/case5_normal_cell_false_positive_img032379.jpg"
+    }
+  ]
+}
