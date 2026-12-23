@@ -144,7 +144,6 @@ pv-el-dual-engine-qa/
 - **PVEL-AD 数据集**：B. Su, H. Chen, P. Chen, G. Bian, K. Liu, W. Liu, *"Deep Learning-Based Solar-Cell Manufacturing Defect Detection with Complementary Attention Mechanism"*, *IEEE Transactions on Industrial Informatics*, 2021, 17(6): 4084–4095.
 - **PatchCore & Anomalib**：K. Roth et al., CVPR 2022; S. Akcay et al., IEEE ICIP 2022.
 - **开源基线模型 A（非本项目训练）**：源自 Hugging Face 仓库 [`azizasyd/yolov11-el-fault-detector`](https://huggingface.co/azizasyd/yolov11-el-fault-detector)（`content/best.onnx`，卡片标注 Apache-2.0）及逐字节同源镜像 [`avinashreddy09/solar-defect-models`](https://huggingface.co/avinashreddy09/solar-defect-models)（`micro_crack_el_detector.onnx`，卡片标注 MIT）；ONNX 内嵌元数据标示 `AGPL-3.0`，请遵循原仓库许可证使用。
-- **本项目自主完成部分**：PVEL-AD 数据摸底与防泄漏划分、开源模型校验与类别映射、YOLOv8s 12 类微调（模型 B）、PatchCore 无监督拟合与纯 CPU 离线部署改造、三态融合判定、E1–E6 全套对比实验、RAG 手册与容错 AI 质检员、SQLite 看板闭环及完整前端工作台。
 
 ## License
 
